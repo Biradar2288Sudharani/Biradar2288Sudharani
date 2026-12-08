@@ -23,8 +23,11 @@
 
 📫 Reach out to me at - sudharanibiradar970@gmail.com 
 
-📊 GitHub Stats  
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Biradar2288Sudharani&show_icons=true&theme=tokyonight)
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Biradar2288Sudharani&show_icons=true&theme=tokyonight&hide_border=true)
+
 
 ### 💻 Languages and Tools:
 
